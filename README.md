@@ -10,7 +10,7 @@ HUD with health hearts, timer, and score
 Sound effects with echo, fade, and reverse filters
 
 ## Built With
-Java · game2D library · Tiled · OOP
+Java, game2D library, Tiled, OOP
 
 ## University
-University of Stirling — CSCU9N6 Games Programming
+University of Stirling CSCU9N6 Games Programming
